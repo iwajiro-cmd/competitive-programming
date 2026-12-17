@@ -8,9 +8,10 @@
 competitive-programming/
 ├── README.md
 ├── .gitignore
-├── 01-Yokan_Party.py   # Yokan Partyの解答（二分探索）
-└── templates/
-    └── base.py        # Pythonの基本構文・データ構造の参照用サンプル
+├── templates/
+│   └── base.py            # Pythonの基本構文・データ構造の参照用サンプル
+└── typical problems/
+    └── 01-Yokan_Party.py   # Yokan Partyの解答（二分探索）
 ```
 
 ## 基本構文の参照
@@ -35,7 +36,7 @@ competitive-programming/
 
 ### 01-Yokan_Party.py
 
-[01-Yokan_Party.py](01-Yokan_Party.py) は、ようかんを切り分けたときの最短のピースの長さを最大化する問題の解答です。
+[01-Yokan_Party.py](typical%20problems/01-Yokan_Party.py) は、ようかんを切り分けたときの最短のピースの長さを最大化する問題の解答です。
 
 - `check(x)`：すべてのピースを長さ `x` 以上にできるか、貪欲に切断して判定します。
 - 二分探索：実現可能な長さの最大値を探します。
@@ -55,7 +56,7 @@ A_1 A_2 ... A_N
 リポジトリのフォルダで実行します（PowerShell）：
 
 ```powershell
-python .\01-Yokan_Party.py
+python ".\typical problems\01-Yokan_Party.py"
 ```
 
 実行後、ターミナルに次の入力例を入力します。
@@ -82,7 +83,7 @@ python .\01-Yokan_Party.py
 6. 出力が期待した答えと一致するか確認します。
 
 新しい解答は、問題名が分かるファイル名で保存します。
-現在は `01-Yokan_Party.py` のように、リポジトリ直下に置いています。
+典型問題の解答は、`typical problems/01-Yokan_Party.py` のように `typical problems` フォルダへ保存します。
 
 ## GitHubへの保存
 
@@ -107,4 +108,4 @@ PC側の編集中の変更は先にコミットし、取り込んだ後に次の
 - `input.txt`
 - `output.txt`
 
-GitHubに残したい解答は、`01-Yokan_Party.py` のように別の名前で保存してください。
+GitHubに残したい解答は、`typical problems/01-Yokan_Party.py` のように問題名が分かる名前で保存してください。
